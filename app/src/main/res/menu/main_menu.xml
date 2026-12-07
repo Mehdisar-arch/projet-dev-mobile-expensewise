@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_categories"
+        android:title="Catégories"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_budgets"
+        android:title="Budgets"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_stats"
+        android:title="Statistiques"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_currency"
+        android:title="Convertisseur"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_settings"
+        android:title="Paramètres"
+        app:showAsAction="never" />
+
+</menu>
